@@ -1,20 +1,19 @@
-# Customer Support Dashboard
+# Customer Support Tracker
 
-I made this project to practice customer support reporting.
+I made this to practice counting support tickets.
+Data is sample data only, 50 sample tickets. Not real people. I am still learning.
 
-Data is sample data only. 50 sample tickets, not real customers.
+## How I did it
+1. I made a small table in data.csv.
+2. In Excel I used COUNTIF to count how many tickets are open and in each category.
+3. In SQL I used SELECT and GROUP BY to count the same thing.
+4. In Python I opened the csv file and counted with a loop.
 
-I counted tickets by status, category and priority. Average solve time in sample data is 4 days.
+## What I learned
+I learned to count tickets by status and category, and find average days. Average in my sample data is about 4 days.
 
-Files:
-- data.csv
-- queries.sql - my SQL practice
-- analysis.py - simple Python summary
+## If interviewer asks
+"I made a small table with sample tickets. Then I counted by status and category and checked average days."
 
+Files: data.csv, queries.sql, analysis.py
 Run: python3 analysis.py
-
-What I learned: count tickets and average days.
-
-CV line: Personal GitHub project with sample data: I made customer support dashboard for 50 sample tickets.
-
-I am still learning.

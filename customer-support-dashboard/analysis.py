@@ -1,13 +1,30 @@
+# This file reads data.csv and counts rows.
 import csv
-from collections import Counter
-from pathlib import Path
+import os
 
-rows = list(csv.DictReader(open(Path(__file__).with_name("data.csv"), encoding="utf-8")))
+# Find data.csv in the same folder as this file
+folder = os.path.dirname(__file__)
+file = open(os.path.join(folder, "data.csv"))
+
+rows = list(csv.DictReader(file))
 print("Total rows:", len(rows))
-for field in ['status', 'category', 'priority']:
-    print("\nBy", field)
-    for name, count in Counter(r[field] for r in rows).most_common():
-        print(f"  {name}: {count}")
 
-days=[int(r["resolution_days"]) for r in rows]
-print("\nAverage resolution days:", round(sum(days)/len(days),1))
+# Count by status
+counts = {}
+for row in rows:
+    name = row["status"]
+    counts[name] = counts.get(name, 0) + 1
+print("By status:", counts)
+
+# Count by category
+counts = {}
+for row in rows:
+    name = row["category"]
+    counts[name] = counts.get(name, 0) + 1
+print("By category:", counts)
+
+# Average days to close a ticket
+total_days = 0
+for row in rows:
+    total_days = total_days + int(row["resolution_days"])
+print("Average days:", total_days / len(rows))

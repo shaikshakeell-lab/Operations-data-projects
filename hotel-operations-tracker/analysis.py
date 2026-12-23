@@ -1,15 +1,24 @@
+# This file reads data.csv and counts rows.
 import csv
-from collections import Counter
-from pathlib import Path
+import os
 
-rows = list(csv.DictReader(open(Path(__file__).with_name("data.csv"), encoding="utf-8")))
+# Find data.csv in the same folder as this file
+folder = os.path.dirname(__file__)
+file = open(os.path.join(folder, "data.csv"))
+
+rows = list(csv.DictReader(file))
 print("Total rows:", len(rows))
 
-for field in ["status", "department", "request_type", "room_type"]:
-    print("\nBy", field)
-    for name, count in Counter(r[field] for r in rows).most_common():
-        print(f"  {name}: {count}")
+# Count by status
+counts = {}
+for row in rows:
+    name = row["status"]
+    counts[name] = counts.get(name, 0) + 1
+print("By status:", counts)
 
-nights = [int(r["nights"]) for r in rows]
-print("\nTotal nights:", sum(nights))
-print("Average nights:", round(sum(nights) / len(nights), 1))
+# Count by department
+counts = {}
+for row in rows:
+    name = row["department"]
+    counts[name] = counts.get(name, 0) + 1
+print("By department:", counts)

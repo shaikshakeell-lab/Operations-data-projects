@@ -2,40 +2,30 @@
 
 Hi, I am Shakeell. I did MBA in International Business in Lyon. I live in France.
 
-I made these small projects to practice Excel, SQL and Python. I am still learning. This is my personal practice work, not company work.
+I made 4 small projects to practice Excel, SQL and Python. I am still learning. This is my own practice work, not company work. All data is sample data.
 
 My GitHub link: https://github.com/shaikshakeell-lab/operations-data-projects
 
 ## My projects
 
-1. Hotel Operations Tracker
-I made this with sample data. 50 sample hotel bookings and guest requests. I counted requests by status and department, like front desk, housekeeping, restaurant and maintenance.
+1. Hotel Tracker - 50 sample bookings and guest requests. I counted by status and department.
+2. HR Tracker - 40 sample candidates. I counted by stage and source.
+3. Customer Support Tracker - 50 sample tickets. I counted by status and category.
+4. Sales Tracker - 45 sample leads. I counted by stage and country.
 
-2. HR Recruitment Tracker
-I made this with sample data. 40 sample candidates. I counted how many candidates in each stage, like applied, interview, hired.
-
-3. Customer Support Dashboard
-Sample data, 50 tickets. I counted tickets by status and category. Average time to solve was 4 days in sample data.
-
-4. Sales Operations Tracker
-Sample data, 45 leads. I counted leads by stage and country and total value.
-
-In every project I have data.csv, queries.sql and analysis.py. Python file is simple, no extra library.
-
-To run one file:
-
-python3 hotel-operations-tracker/analysis.py
+## How I did every project
+1. I made a small table in data.csv.
+2. In Excel I counted with COUNTIF.
+3. In SQL I counted with SELECT and GROUP BY.
+4. In Python I opened the csv file and counted with a loop.
 
 ## Line for my CV
-
-Personal projects on GitHub: I made simple Excel, SQL and Python trackers for hotel operations, HR, customer support and sales to practice counting and summary reports.
+Personal projects on GitHub: I made simple Excel, SQL and Python trackers for hotel, HR, customer support and sales to practice counting.
 
 ## Ligne pour mon CV
-
-Projets personnels sur GitHub : j'ai fait des tableaux simples avec Excel, SQL et Python pour les opérations hôtelières, RH, support client et ventes, pour pratiquer les comptages et les résumés.
+Projets personnels sur GitHub : j'ai fait des tableaux simples avec Excel, SQL et Python pour l'hôtel, RH, support client et ventes, pour pratiquer les comptages.
 
 ## Next I want to learn
-
-- Explain COUNTIF and COUNTIFS in my own words
-- Power BI
+- COUNTIFS in Excel
 - More SQL practice
+- Power BI basic

@@ -1,5 +1,12 @@
--- table name: tickets
-SELECT status, COUNT(*) AS total FROM tickets GROUP BY status ORDER BY total DESC;
-SELECT category, COUNT(*) AS total FROM tickets GROUP BY category ORDER BY total DESC;
-SELECT AVG(resolution_days) AS average_days FROM tickets;
-SELECT COUNT(*) AS high_priority_open FROM tickets WHERE priority = 'High' AND status = 'Open';
+-- My SQL practice. Table name: tickets
+-- How many tickets in total?
+SELECT COUNT(*) FROM tickets;
+
+-- Count tickets by status
+SELECT status, COUNT(*) FROM tickets GROUP BY status;
+
+-- Count tickets by category
+SELECT category, COUNT(*) FROM tickets GROUP BY category;
+
+-- How many tickets are still open?
+SELECT COUNT(*) FROM tickets WHERE status = 'Open';
