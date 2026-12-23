@@ -5,7 +5,6 @@ Hi, I am Shakeell. I did MBA in International Business in Lyon. I live in France
 I made these small projects to practice Excel, SQL and Python. I am still learning. This is my personal practice work, not company work.
 
 My GitHub link: https://github.com/shaikshakeell-lab/operations-data-projects
-(Note: link will work after I create the public repository on GitHub.)
 
 ## My projects
 
