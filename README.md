@@ -8,8 +8,8 @@ My GitHub link: https://github.com/shaikshakeell-lab/operations-data-projects
 
 ## My projects
 
-1. Job Search Tracker
-I tracked my 73 job applications. I counted by country and by status, like waiting, assessment, rejected. I checked total is 73.
+1. Hotel Operations Tracker
+I made this with sample data. 50 sample hotel bookings and guest requests. I counted requests by status and department, like front desk, housekeeping, restaurant and maintenance.
 
 2. HR Recruitment Tracker
 I made this with sample data. 40 sample candidates. I counted how many candidates in each stage, like applied, interview, hired.
@@ -24,15 +24,15 @@ In every project I have data.csv, queries.sql and analysis.py. Python file is si
 
 To run one file:
 
-python3 hr-recruitment-tracker/analysis.py
+python3 hotel-operations-tracker/analysis.py
 
 ## Line for my CV
 
-Personal projects on GitHub: I made simple Excel, SQL and Python trackers for job search, HR, customer support and sales to practice counting and summary reports.
+Personal projects on GitHub: I made simple Excel, SQL and Python trackers for hotel operations, HR, customer support and sales to practice counting and summary reports.
 
 ## Ligne pour mon CV
 
-Projets personnels sur GitHub : j'ai fait des tableaux simples avec Excel, SQL et Python pour le suivi de candidatures, RH, support client et ventes, pour pratiquer les comptages et les résumés.
+Projets personnels sur GitHub : j'ai fait des tableaux simples avec Excel, SQL et Python pour les opérations hôtelières, RH, support client et ventes, pour pratiquer les comptages et les résumés.
 
 ## Next I want to learn
 
