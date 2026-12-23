@@ -1,0 +1,51 @@
+ticket,category,priority,status,resolution_days
+Ticket 01,Payment,Medium,Open,2
+Ticket 02,Delivery,High,Open,3
+Ticket 03,Account,Low,Open,4
+Ticket 04,Product Question,Medium,Open,5
+Ticket 05,Login,High,Open,6
+Ticket 06,Payment,Low,Open,7
+Ticket 07,Delivery,Medium,Open,1
+Ticket 08,Account,High,Open,2
+Ticket 09,Product Question,Low,In Progress,3
+Ticket 10,Login,Medium,In Progress,4
+Ticket 11,Payment,High,In Progress,5
+Ticket 12,Delivery,Low,In Progress,6
+Ticket 13,Account,Medium,In Progress,7
+Ticket 14,Product Question,High,In Progress,1
+Ticket 15,Login,Low,In Progress,2
+Ticket 16,Payment,Medium,In Progress,3
+Ticket 17,Delivery,High,Resolved,4
+Ticket 18,Account,Low,Resolved,5
+Ticket 19,Product Question,Medium,Resolved,6
+Ticket 20,Login,High,Resolved,7
+Ticket 21,Payment,Low,Resolved,1
+Ticket 22,Delivery,Medium,Resolved,2
+Ticket 23,Account,High,Resolved,3
+Ticket 24,Product Question,Low,Resolved,4
+Ticket 25,Login,Medium,Resolved,5
+Ticket 26,Payment,High,Resolved,6
+Ticket 27,Delivery,Low,Resolved,7
+Ticket 28,Account,Medium,Resolved,1
+Ticket 29,Product Question,High,Resolved,2
+Ticket 30,Login,Low,Resolved,3
+Ticket 31,Payment,Medium,Resolved,4
+Ticket 32,Delivery,High,Resolved,5
+Ticket 33,Account,Low,Resolved,6
+Ticket 34,Product Question,Medium,Resolved,7
+Ticket 35,Login,High,Resolved,1
+Ticket 36,Payment,Low,Closed,2
+Ticket 37,Delivery,Medium,Closed,3
+Ticket 38,Account,High,Closed,4
+Ticket 39,Product Question,Low,Closed,5
+Ticket 40,Login,Medium,Closed,6
+Ticket 41,Payment,High,Closed,7
+Ticket 42,Delivery,Low,Closed,1
+Ticket 43,Account,Medium,Closed,2
+Ticket 44,Product Question,High,Closed,3
+Ticket 45,Login,Low,Closed,4
+Ticket 46,Payment,Medium,Closed,5
+Ticket 47,Delivery,High,Closed,6
+Ticket 48,Account,Low,Closed,7
+Ticket 49,Product Question,Medium,Closed,1
+Ticket 50,Login,High,Closed,2

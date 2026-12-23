@@ -1,0 +1,41 @@
+candidate,role,source,stage
+Candidate 01,Operations Assistant,Indeed,Applied
+Candidate 02,Customer Support,Company Website,Applied
+Candidate 03,Sales Support,Referral,Applied
+Candidate 04,HR Assistant,Job Fair,Applied
+Candidate 05,Operations Assistant,LinkedIn,Applied
+Candidate 06,Customer Support,Indeed,Applied
+Candidate 07,Sales Support,Company Website,Applied
+Candidate 08,HR Assistant,Referral,Applied
+Candidate 09,Operations Assistant,Job Fair,Applied
+Candidate 10,Customer Support,LinkedIn,Applied
+Candidate 11,Sales Support,Indeed,Screening
+Candidate 12,HR Assistant,Company Website,Screening
+Candidate 13,Operations Assistant,Referral,Screening
+Candidate 14,Customer Support,Job Fair,Screening
+Candidate 15,Sales Support,LinkedIn,Screening
+Candidate 16,HR Assistant,Indeed,Screening
+Candidate 17,Operations Assistant,Company Website,Screening
+Candidate 18,Customer Support,Referral,Screening
+Candidate 19,Sales Support,Job Fair,Interview
+Candidate 20,HR Assistant,LinkedIn,Interview
+Candidate 21,Operations Assistant,Indeed,Interview
+Candidate 22,Customer Support,Company Website,Interview
+Candidate 23,Sales Support,Referral,Interview
+Candidate 24,HR Assistant,Job Fair,Interview
+Candidate 25,Operations Assistant,LinkedIn,Interview
+Candidate 26,Customer Support,Indeed,Interview
+Candidate 27,Sales Support,Company Website,Offer
+Candidate 28,HR Assistant,Referral,Offer
+Candidate 29,Operations Assistant,Job Fair,Offer
+Candidate 30,Customer Support,LinkedIn,Offer
+Candidate 31,Sales Support,Indeed,Hired
+Candidate 32,HR Assistant,Company Website,Hired
+Candidate 33,Operations Assistant,Referral,Hired
+Candidate 34,Customer Support,Job Fair,Hired
+Candidate 35,Sales Support,LinkedIn,Rejected
+Candidate 36,HR Assistant,Indeed,Rejected
+Candidate 37,Operations Assistant,Company Website,Rejected
+Candidate 38,Customer Support,Referral,Rejected
+Candidate 39,Sales Support,Job Fair,Rejected
+Candidate 40,HR Assistant,LinkedIn,Rejected
